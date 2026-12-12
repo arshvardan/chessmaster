@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#161512">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChessMaster</title>
+    <link rel="stylesheet" href="chess.css">
+</head>
+<script>
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js");
+    });
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+<body>
+<div class="container">
+    <h1>♟ ChessMaster</h1>
+    <h2>Play Chess</h2>
+    <button onclick="newGame()">New Game</button>
+    <div id="chessBoard"></div>
+
+    <button id="installBtn" hidden>
+    📲 Install ChessMaster
+</button>
+</div>
+
+
+<script src="chess.js"></script>
+
+<script>
+let deferredPrompt;
+
+const installBtn = document.getElementById("installBtn");
+
+window.addEventListener("beforeinstallprompt", (event) => {
+    event.preventDefault();
+    deferredPrompt = event;
+    installBtn.hidden = false;
+});
+
+installBtn.addEventListener("click", async () => {
+    if (!deferredPrompt) return;
+
+    deferredPrompt.prompt();
+
+    await deferredPrompt.userChoice;
+
+    deferredPrompt = null;
+    installBtn.hidden = true;
+});
+</script>
+
+</body>
+</html>

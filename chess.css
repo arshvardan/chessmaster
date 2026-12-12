@@ -1,0 +1,128 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #161512;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    font-size: 42px;
+    color: #81b64c;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+p {
+    color: #bdbdbd;
+    margin-bottom: 25px;
+}
+
+button {
+    background: #81b64c;
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #6b9b3e;
+}
+#chessBoard {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    width: min(90vw, 480px);
+    aspect-ratio: 1;
+    margin: 25px auto;
+    border: 4px solid #81b64c;
+}
+
+#chessBoard div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(22px, 6vw, 42px);
+}
+
+.light {
+    background: #eeeed2;
+    color: #222;
+}
+
+.dark {
+    background: #769656;
+    color: #222;
+}
+#chessBoard .selected {
+    background: #f6f669;
+    outline: 3px solid #333;
+}
+/* Chess Board Design */
+
+#chessBoard {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    width: min(90vw, 560px);
+    aspect-ratio: 1;
+    margin: 25px auto;
+    border: 5px solid #3b3935;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+#chessBoard div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(25px, 6vw, 48px);
+    cursor: pointer;
+    user-select: none;
+}
+
+.light {
+    background: #eeeed2;
+}
+
+.dark {
+    background: #769656;
+}
+
+#chessBoard .selected {
+    background: #f6f669;
+}
+
+#status {
+    font-size: 20px;
+    color: #81b64c;
+    font-weight: bold;
+    margin-top: 15px;
+}
+#installBtn {
+    background: #3b82f6;
+    margin: 10px;
+}
+
+#installBtn:hover {
+    background: #2563eb;
+}

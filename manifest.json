@@ -1,0 +1,18 @@
+{
+  "name": "ChessMaster",
+  "short_name": "ChessMaster",
+  "description": "Play chess with ChessMaster",
+  "start_url": "./chess.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#161512",
+  "theme_color": "#161512",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icons/unicorn-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
