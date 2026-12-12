@@ -2,7 +2,7 @@
   "name": "ChessMaster",
   "short_name": "ChessMaster",
   "description": "Play chess with ChessMaster",
-  "start_url": "./chess.html",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#161512",
